@@ -1,0 +1,7 @@
+<component name="CopyrightManager">
+  <settings default="Belay Copyright Notice">
+    <module2copyright>
+      <element module="All" copyright="Belay Copyright Notice" />
+    </module2copyright>
+  </settings>
+</component>
